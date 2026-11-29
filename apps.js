@@ -29,12 +29,12 @@ window.APPS = {
   ttlog: {
     name: "TT Log",
     nameKo: "뛰뛰로그",
-    icon: "img/ttlog.png",
-    ko: "수유·기저귀·수면, 잠금 화면에서 한 번에 기록",
-    en: "Log feeds, diapers and sleep from the lock screen",
-    shot: "img/ttlog-shot.jpg",
-    introKo: "마지막 수유가 몇 분 전인지 한눈에 보여요.<br>젖병을 끌어서 양을 맞추고,<br>엄마 아빠가 같은 기록을 함께 봐요.",
-    introEn: "See how long ago the last feed was.<br>Drag the bottle to set the amount,<br>and share the same log with your partner.",
+    icon: "img/ttlog.png?v=2",
+    ko: "아기 사진으로 꾸미는 육아 기록",
+    en: "A baby log you decorate with your baby's photo",
+    shot: "img/ttlog-shot.jpg?v=2",
+    introKo: "우리 아기 사진 위에 오늘 기록이 한눈에.<br>잠금 화면에서 한 번에 수유·기저귀·수면 기록,<br>엄마 아빠가 같은 기록을 함께 봐요.",
+    introEn: "Today's log right on your baby's photo.<br>One tap from the lock screen for feeds, diapers and sleep,<br>and the same log for both parents.",
     // status: "review" 면 '심사 대기 중', "prep" 이면 '준비 중', 없으면 '곧 출시'. 출시되면 live: true 로 (2026-11-28 App Store 심사 제출)
     ios: { url: "https://apps.apple.com/app/id6840323712", live: false, status: "review" },
     android: { url: "https://play.google.com/store/apps/details?id=com.ttlabs.tt_log", live: false, status: "prep" }

@@ -1,5 +1,30 @@
 [
  {
+  "content_id": "2026-11-28-report-reels3-video-tt_labs_",
+  "slug": "2026-11-28-reels-length-2-7-million-buffer",
+  "day": "2026-11-28",
+  "title": {
+   "ko": "릴스 270만 개로 본 적정 길이",
+   "en": "What 2.7 Million Reels Say About Ideal Length"
+  },
+  "summary": {
+   "ko": "릴스는 짧을수록 좋은 줄 알았는데, Buffer 데이터를 보니 달랐어요.",
+   "en": "I assumed shorter reels would win, but Buffer's data said otherwise."
+  },
+  "cover": true,
+  "images": [],
+  "youtube": "",
+  "media": "video",
+  "gallery": {
+   "ko": [],
+   "en": []
+  },
+  "videos": {
+   "ko": "video-ko.mp4",
+   "en": "video-en.mp4"
+  }
+ },
+ {
   "content_id": "2026-11-28-vlog-feeding-tt_labs_",
   "slug": "2026-11-28-newborn-feeding-log-app",
   "day": "2026-11-28",

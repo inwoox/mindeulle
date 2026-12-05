@@ -1,5 +1,30 @@
 [
  {
+  "content_id": "2026-12-05-vlog-first-gift-tt_labs_",
+  "slug": "2026-12-05-first-gift-for-17-day-old-baby",
+  "day": "2026-12-05",
+  "title": {
+   "ko": "아빠가 17일 된 아기한테 준 첫 선물",
+   "en": "My First Gift to Our 17-Day-Old Baby"
+  },
+  "summary": {
+   "ko": "조리원에서 틈틈이 만든 육아 기록 앱을 출시했어요.",
+   "en": "I built a baby log app in my spare moments at the care center and released it."
+  },
+  "cover": true,
+  "images": [],
+  "youtube": "",
+  "media": "video",
+  "gallery": {
+   "ko": [],
+   "en": []
+  },
+  "videos": {
+   "ko": "video-ko.mp4",
+   "en": "video-en.mp4"
+  }
+ },
+ {
   "content_id": "2026-11-28-report-reels3-video-tt_labs_",
   "slug": "2026-11-28-reels-length-2-7-million-buffer",
   "day": "2026-11-28",

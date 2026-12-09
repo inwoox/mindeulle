@@ -1,5 +1,30 @@
 [
  {
+  "content_id": "2026-12-09-vlog-discharge-day-tt_labs_",
+  "slug": "2026-12-09-discharge-day-new-parent-review",
+  "day": "2026-12-09",
+  "title": {
+   "ko": "조리원 퇴소 당일, 초보 부모 후기",
+   "en": "Day one home from the postpartum center"
+  },
+  "summary": {
+   "ko": "조리원을 나와 보니 몰랐던 육아가 한꺼번에 밀려왔고, 수유 앱을 고쳐 심사까지 올렸어요.",
+   "en": "Home from the postpartum center, the real routine hit all at once, and I still shipped a baby app update."
+  },
+  "cover": true,
+  "images": [],
+  "youtube": "",
+  "media": "video",
+  "gallery": {
+   "ko": [],
+   "en": []
+  },
+  "videos": {
+   "ko": "video-ko.mp4",
+   "en": "video-en.mp4"
+  }
+ },
+ {
   "content_id": "2026-12-06-vlog-d1-run-tt_labs_",
   "slug": "2026-12-06-day-before-baby-comes-home-run",
   "day": "2026-12-06",

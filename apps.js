@@ -27,8 +27,8 @@ window.APPS = {
     android: { url: "https://play.google.com/store/apps/details?id=com.kokcut.kokcut", live: false, test: "kokcut-test/" }
   },
   ttlog: {
-    name: "TT Log",
-    nameKo: "뛰뛰로그",
+    name: "BebeDay",
+    nameKo: "BebeDay",
     icon: "img/ttlog.png?v=2",
     ko: "아기 사진으로 꾸미는 육아 기록",
     en: "A baby log you decorate with your baby's photo",

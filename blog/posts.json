@@ -1,5 +1,39 @@
 [
  {
+  "content_id": "2026-12-13-update-bebeday-night-feed-tt_labs_",
+  "slug": "2026-12-13-night-feed-alerts-bebeday-update",
+  "day": "2026-12-13",
+  "title": {
+   "ko": "새벽 수유하다 앱 업데이트한 썰",
+   "en": "Night feeds turned into an app update"
+  },
+  "summary": {
+   "ko": "새벽 수유하다 떠올라서 BebeDay에 수유 알림을 넣었어요.",
+   "en": "A 3 a.m. feed made me add feeding alerts to BebeDay."
+  },
+  "cover": true,
+  "images": [],
+  "youtube": "",
+  "media": "images",
+  "gallery": {
+   "ko": [
+    "card-ko-1.jpg",
+    "card-ko-2.jpg",
+    "card-ko-3.jpg",
+    "card-ko-4.jpg",
+    "card-ko-5.jpg"
+   ],
+   "en": [
+    "card-en-1.jpg",
+    "card-en-2.jpg",
+    "card-en-3.jpg",
+    "card-en-4.jpg",
+    "card-en-5.jpg"
+   ]
+  },
+  "videos": {}
+ },
+ {
   "content_id": "2026-12-09-vlog-discharge-day-tt_labs_",
   "slug": "2026-12-09-discharge-day-new-parent-review",
   "day": "2026-12-09",

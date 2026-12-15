@@ -1,5 +1,39 @@
 [
  {
+  "content_id": "2026-12-14-vlog-dad-24h-tt_labs_",
+  "slug": "2026-12-14-newborn-dad-24-hours",
+  "day": "2026-12-14",
+  "title": {
+   "ko": "신생아 아빠의 24시간",
+   "en": "A newborn dad's 24 hours"
+  },
+  "summary": {
+   "ko": "3주 동안 찍어 둔 영상을 촬영 시각 순서대로 이어 하루로 만들어 봤어요.",
+   "en": "I lined up three weeks of clips by the time they were shot and turned them into one day."
+  },
+  "cover": true,
+  "images": [],
+  "youtube": "",
+  "media": "images",
+  "gallery": {
+   "ko": [
+    "card-ko-1.jpg",
+    "card-ko-2.jpg",
+    "card-ko-3.jpg",
+    "card-ko-4.jpg",
+    "card-ko-5.jpg"
+   ],
+   "en": [
+    "card-en-1.jpg",
+    "card-en-2.jpg",
+    "card-en-3.jpg",
+    "card-en-4.jpg",
+    "card-en-5.jpg"
+   ]
+  },
+  "videos": {}
+ },
+ {
   "content_id": "2026-12-14-vlog-feed-count-tt_labs_",
   "slug": "2026-12-14-baby-feeding-log-first-week-home",
   "day": "2026-12-14",

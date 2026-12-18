@@ -38,6 +38,19 @@ window.APPS = {
     // status: "review" 면 '심사 대기 중', "prep" 이면 '준비 중', 없으면 '곧 출시'. 출시되면 live: true 로 (2026-11-28 App Store 심사 제출)
     ios: { url: "https://apps.apple.com/app/id6840323712", live: true },  // 2026-12-01 App Store 출시
     android: { url: "https://play.google.com/store/apps/details?id=com.ttlabs.tt_log", live: false, test: "ttlog-test/" }  // 2026-12-18 비공개 테스트 링크 연결
+  },
+  picslim: {
+    name: "PicSlim",
+    nameKo: "픽슬림",
+    icon: "img/picslim.png",
+    ko: "원클릭으로 용량 줄이기, 분류, 삭제까지",
+    en: "Shrink, sort & delete in a tap",
+    shot: "img/picslim-shot.jpg",
+    introKo: "큰 사진·동영상부터 한눈에.<br>화질은 그대로 용량만 줄이고,<br>앨범으로 분류하고, 안전하게 지워요.",
+    introEn: "Your biggest photos and videos first.<br>Shrink them without losing quality,<br>sort them into albums and delete safely.",
+    // 2026-12-18 App Store 심사 제출 · Play 비공개 테스트 검토 중. 출시되면 live: true 로
+    ios: { url: "https://apps.apple.com/app/id6848923006", live: false, status: "review" },
+    android: { url: "https://play.google.com/store/apps/details?id=com.inwoox.picslim", live: false, test: "picslim-test/" }
   }
 };
 

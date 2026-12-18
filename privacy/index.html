@@ -69,7 +69,7 @@
         <ul class="facts">
           <li><span>사진·영상</span><span>기기 안에서만</span></li>
           <li><span>사용 통계</span><span>모으지 않음</span></li>
-          <li><span>지역 이름</span><span>Apple 위치 서비스로 확인</span></li>
+          <li><span>지역 이름</span><span>Apple·Google 위치 서비스로 확인</span></li>
           <li><span>결제</span><span>없음</span></li>
         </ul>
       </div>
@@ -82,7 +82,7 @@
       <li>편집할 사진·영상을 고르고 결과물을 저장하는 데만 사진 보관함(갤러리)에 접근합니다. PaceGraphy는 러닝 앱의 기록 캡처를 고를 때도 접근합니다. BebeDay는 홈 화면 배경으로 쓸 아기 사진을 고를 때만 접근하며, 고른 사진은 기기 안에만 저장합니다.</li>
       <li>사진과 영상은 PaceGraphy의 기록 글자·경로 인식을 포함해 모두 기기 안에서 처리되며, 외부 서버로 보내지 않습니다.</li>
       <li>픽슬림은 큰 파일을 찾기 위해 사진 보관함 전체의 파일 크기를 읽고, 사용자가 고른 사진·영상만 용량을 줄인 복사본으로 저장하거나 앨범에 넣거나 지웁니다. 지우기는 기기의 확인을 거치며, 아이폰은 사진 앱의 "최근 삭제된 항목"으로 갑니다. 삭제함 목록과 설정은 기기 안에만 저장합니다. 안드로이드에서는 앨범이 폴더라서 앨범에 넣으면 사진을 그 폴더로 옮기고, 지우기는 기기 휴지통(30일 보관)으로 보냅니다.</li>
-      <li>픽슬림은 앨범 안 사진을 지역별로 묶을 때, 위치 정보가 있는 사진의 좌표를 Apple 위치 서비스(역지오코딩)에 보내 "춘천" 같은 지역 이름을 받습니다. 사진 자체는 보내지 않으며, 이 정보는 <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 처리방침</a>에 따라 처리됩니다.</li>
+      <li>픽슬림은 앨범 안 사진을 지역별로 묶을 때, 위치 정보가 있는 사진의 좌표를 아이폰은 Apple 위치 서비스, 안드로이드는 Google 위치 서비스(역지오코딩)에 보내 "춘천" 같은 지역 이름을 받습니다. 사진 자체는 보내지 않고 좌표는 저장하지 않으며, 각각 <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 처리방침</a>과 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>에 따라 처리됩니다. 안드로이드에서 사진 위치 접근을 허용하지 않으면 보내지 않습니다.</li>
     </ul>
   </section>
 
@@ -207,7 +207,7 @@
         <ul class="facts">
           <li><span>Photos &amp; videos</span><span>On device only</span></li>
           <li><span>Usage statistics</span><span>Not collected</span></li>
-          <li><span>Place names</span><span>Looked up with Apple location services</span></li>
+          <li><span>Place names</span><span>Looked up with Apple or Google location services</span></li>
           <li><span>Payments</span><span>None</span></li>
         </ul>
       </div>
@@ -220,7 +220,7 @@
       <li>The apps access your photo library only to let you choose photos and videos to edit and to save the results. PaceGraphy also accesses it when you choose a screenshot of your running app. BebeDay accesses it only when you choose a baby photo for the home screen background, and keeps that photo on your device.</li>
       <li>Your photos and videos, including PaceGraphy's text and route recognition, are processed on your device and are never sent to a server.</li>
       <li>PicSlim reads the file sizes of your whole photo library to find big files. It only shrinks (saving a smaller copy), adds to albums or deletes the photos and videos you choose. Deleting goes through your phone's confirmation; on iPhone, deleted items go to "Recently Deleted" in the Photos app. Its Trash list and settings are stored on your device only. On Android, albums are folders, so adding a photo to an album moves it into that folder, and deleting sends it to the device trash (kept for 30 days).</li>
-      <li>To group album photos by place, PicSlim sends the coordinates of photos that have location data to Apple location services (reverse geocoding) to get a place name such as "Chuncheon". The photos themselves are never sent. This is processed under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
+      <li>To group album photos by place, PicSlim sends the coordinates of photos that have location data to Apple location services on iPhone, or Google location services on Android (reverse geocoding), to get a place name such as "Chuncheon". The photos themselves are never sent and the coordinates are not stored. This is processed under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. On Android, nothing is sent if you don't allow access to photo locations.</li>
     </ul>
   </section>
 

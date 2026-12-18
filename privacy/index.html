@@ -23,7 +23,7 @@
 
 <!-- 한국어 -->
 <div class="ko">
-  <p class="eyebrow">시행일 2026년 12월 13일</p>
+  <p class="eyebrow">시행일 2026년 12월 18일</p>
   <h1>개인정보 처리방침</h1>
   <p class="lead">뛰뛰랩스가 만든 앱 KokCut(콕컷), PaceGraphy(페이스그라피), BebeDay(옛 이름 뛰뛰로그)가 정보를 어떻게 다루는지 설명합니다.</p>
   <p class="muted" style="margin-top:8px">뛰뛰랩스는 민들레스튜디오의 앱 브랜드입니다.</p>
@@ -64,6 +64,15 @@
           <li><span>결제</span><span>없음</span></li>
         </ul>
       </div>
+      <div class="card" id="picslim">
+        <div class="app-head"><img src="../img/picslim.png" alt=""><div><b>픽슬림</b><span>원클릭으로 용량 줄이기, 분류, 삭제</span></div></div>
+        <ul class="facts">
+          <li><span>사진·영상</span><span>기기 안에서만</span></li>
+          <li><span>사용 통계</span><span>모으지 않음</span></li>
+          <li><span>지역 이름</span><span>Apple 위치 서비스로 확인</span></li>
+          <li><span>결제</span><span>없음</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -72,6 +81,8 @@
     <ul>
       <li>편집할 사진·영상을 고르고 결과물을 저장하는 데만 사진 보관함(갤러리)에 접근합니다. PaceGraphy는 러닝 앱의 기록 캡처를 고를 때도 접근합니다. BebeDay는 홈 화면 배경으로 쓸 아기 사진을 고를 때만 접근하며, 고른 사진은 기기 안에만 저장합니다.</li>
       <li>사진과 영상은 PaceGraphy의 기록 글자·경로 인식을 포함해 모두 기기 안에서 처리되며, 외부 서버로 보내지 않습니다.</li>
+      <li>픽슬림은 큰 파일을 찾기 위해 사진 보관함 전체의 파일 크기를 읽고, 사용자가 고른 사진·영상만 용량을 줄인 복사본으로 저장하거나 앨범에 넣거나 지웁니다. 지우기는 iOS의 확인을 거치며, 지운 항목은 사진 앱의 "최근 삭제된 항목"으로 갑니다. 삭제함·보호 목록과 설정은 기기 안에만 저장합니다.</li>
+      <li>픽슬림은 앨범 안 사진을 지역별로 묶을 때, 위치 정보가 있는 사진의 좌표를 Apple 위치 서비스(역지오코딩)에 보내 "춘천" 같은 지역 이름을 받습니다. 사진 자체는 보내지 않으며, 이 정보는 <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 처리방침</a>에 따라 처리됩니다.</li>
     </ul>
   </section>
 
@@ -130,7 +141,7 @@
   <section>
     <h2><span class="num">7</span>제3자 제공</h2>
     <ul>
-      <li>위 2번의 사용 통계, 3번의 진단 정보, 5번의 가족 공유·음성 인식 외에는 어떤 정보도 외부로 보내거나 제3자와 공유하지 않습니다.</li>
+      <li>위 2번의 사용 통계, 3번의 진단 정보, 5번의 가족 공유·음성 인식, 1번의 픽슬림 지역 이름 확인 외에는 어떤 정보도 외부로 보내거나 제3자와 공유하지 않습니다.</li>
       <li>TT Labs 게시 도구(내부용)는 뛰뛰랩스 자신의 SNS 계정에 우리 콘텐츠를 올릴 때만 쓰고, 그 계정의 로그인 토큰 외에 다른 사용자의 정보를 모으지 않습니다.</li>
     </ul>
   </section>
@@ -150,7 +161,7 @@
 
 <!-- English -->
 <div class="en">
-  <p class="eyebrow">Effective December 13, 2026</p>
+  <p class="eyebrow">Effective December 18, 2026</p>
   <h1>Privacy Policy</h1>
   <p class="lead">How KokCut, PaceGraphy, and BebeDay, apps made by TT Labs, handle your information.</p>
   <p class="muted" style="margin-top:8px">TT Labs is the app brand of Mindeulle Studio.</p>
@@ -191,6 +202,15 @@
           <li><span>Payments</span><span>None</span></li>
         </ul>
       </div>
+      <div class="card" id="picslim-en">
+        <div class="app-head"><img src="../img/picslim.png" alt=""><div><b>PicSlim</b><span>Shrink, sort &amp; delete in a tap</span></div></div>
+        <ul class="facts">
+          <li><span>Photos &amp; videos</span><span>On device only</span></li>
+          <li><span>Usage statistics</span><span>Not collected</span></li>
+          <li><span>Place names</span><span>Looked up with Apple location services</span></li>
+          <li><span>Payments</span><span>None</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -199,6 +219,8 @@
     <ul>
       <li>The apps access your photo library only to let you choose photos and videos to edit and to save the results. PaceGraphy also accesses it when you choose a screenshot of your running app. BebeDay accesses it only when you choose a baby photo for the home screen background, and keeps that photo on your device.</li>
       <li>Your photos and videos, including PaceGraphy's text and route recognition, are processed on your device and are never sent to a server.</li>
+      <li>PicSlim reads the file sizes of your whole photo library to find big files. It only shrinks (saving a smaller copy), adds to albums or deletes the photos and videos you choose. Deleting goes through iOS's confirmation, and deleted items go to "Recently Deleted" in the Photos app. Its Trash and Protected lists and settings are stored on your device only.</li>
+      <li>To group album photos by place, PicSlim sends the coordinates of photos that have location data to Apple location services (reverse geocoding) to get a place name such as "Chuncheon". The photos themselves are never sent. This is processed under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
     </ul>
   </section>
 
@@ -257,7 +279,7 @@
   <section>
     <h2><span class="num">7</span>Sharing with third parties</h2>
     <ul>
-      <li>Apart from the usage statistics in section 2, the diagnostics in section 3, and BebeDay's family sharing and speech recognition in section 5, we do not send any information off your device or share it with third parties.</li>
+      <li>Apart from the usage statistics in section 2, the diagnostics in section 3, BebeDay's family sharing and speech recognition in section 5, and PicSlim's place-name lookup in section 1, we do not send any information off your device or share it with third parties.</li>
       <li>TT Labs Publisher (an internal tool) is used only to post our own content to TT Labs' own social accounts. Apart from that account's sign-in token, it does not collect any user data.</li>
     </ul>
   </section>

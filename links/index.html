@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>뛰뛰랩스 앱 받기</title>
-<meta name="description" content="PaceGraphy · KokCut · BebeDay · PicSlim — App Store, Google Play에서 받기">
+<meta name="description" content="BebeDay · PicSlim · PaceGraphy · KokCut — App Store, Google Play에서 받기">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="뛰뛰랩스 앱 받기">
-<meta property="og:description" content="PaceGraphy · KokCut · BebeDay · PicSlim — App Store, Google Play">
+<meta property="og:description" content="BebeDay · PicSlim · PaceGraphy · KokCut — App Store, Google Play">
 <meta property="og:url" content="https://inwoox.github.io/mindeulle/links/">
-<meta property="og:image" content="https://inwoox.github.io/mindeulle/img/pacegraphy.png">
+<meta property="og:image" content="https://inwoox.github.io/mindeulle/img/og-ttlabs.jpg">
 <link rel="icon" href="../img/pacegraphy.png">
-<link rel="stylesheet" href="../style.css?v=20261119d">
+<link rel="stylesheet" href="../style.css?v=20261219a">
 <script src="../lang.js?v=20261119d"></script>
 <script src="../apps.js?v=20261218b"></script>
 </head>
@@ -28,12 +28,14 @@
 
 <main class="wrap links-page">
   <div class="ko">
-    <h1>앱 받기</h1>
-    <p class="lead">쓰는 폰에 맞는 스토어를 눌러 주세요.</p>
+    <div class="hero"><img class="char" src="../img/tt-character.png" alt="" width="900" height="828">
+    <h1>작고 쓸모 있는 앱을<br>만들어요</h1>
+    <p class="lead">쓰는 폰에 맞는 스토어를 눌러 주세요</p></div>
   </div>
   <div class="en">
-    <h1>Get the apps</h1>
-    <p class="lead">Tap the store for your phone.</p>
+    <div class="hero"><img class="char" src="../img/tt-character.png" alt="" width="900" height="828">
+    <h1>Small, useful apps</h1>
+    <p class="lead">Tap the store for your phone</p></div>
   </div>
 
   <div class="store-list" id="list"></div>
@@ -109,7 +111,9 @@
   }
 
   var html = "";
-  Object.keys(window.APPS).forEach(function (id) {
+  // 순서 (2026-12-19 사용자): BebeDay → PicSlim → PaceGraphy → KokCut, 그 밖의 앱은 뒤에
+  var ORDER = ["ttlog", "picslim", "pacegraphy", "kokcut"];
+  ORDER.filter(function (id) { return window.APPS[id]; }).concat(Object.keys(window.APPS).filter(function (id) { return ORDER.indexOf(id) < 0; })).forEach(function (id) {
     var a = window.APPS[id];
     var extra = "";
     if (!a.android.live && a.android.test) {
